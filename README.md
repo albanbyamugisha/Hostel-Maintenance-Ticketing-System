@@ -16,7 +16,15 @@ This was a group project. It is built by our group, not by one person.
 
 Ticket lifecycle: reported, assigned, in progress (or on hold), resolved, then closed or reopened. The allowed changes for each role are enforced in `js/api.js`.
 
-## Built with
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/javascript.svg" width="36" height="36" alt=""><br>JavaScript</td>
+    <td align="center"><img src="docs/icons/html5.svg" width="36" height="36" alt=""><br>HTML</td>
+    <td align="center"><img src="docs/icons/css.svg" width="36" height="36" alt=""><br>CSS</td>
+  </tr>
+</table>
 
 - Plain JavaScript (ES modules), HTML and CSS. No framework, no build step and no package install.
 - Chart.js for the report charts (bundled in `vendor/`, MIT licence file included).
